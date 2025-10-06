@@ -1,0 +1,13 @@
+{
+  "name": "parkit-website",
+  "version": "1.0.0",
+  "description": "Smart Parking Solutions in Dubai",
+  "main": "index.html",
+  "scripts": {
+    "build": "echo 'No build step required for static site'",
+    "start": "echo 'Static site - serve index.html'"
+  },
+  "keywords": ["parking", "dubai", "website", "static"],
+  "author": "Your Name",
+  "license": "MIT"
+}
